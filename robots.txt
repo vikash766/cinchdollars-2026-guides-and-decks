@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vikash766.github.io/cinchdollars-2026-guides-and-decks/sitemap.xml
